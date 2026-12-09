@@ -1,0 +1,5 @@
+outs:
+- md5: 3e8c637707b189585990a3487f59c6ea
+  size: 389285
+  hash: md5
+  path: credit.csv

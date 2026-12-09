@@ -33,3 +33,8 @@ models/
 !.vscode/extensions.json
 .idea/
 .DS_Store
+
+# Local DVC remote and MLflow server data (kept inside the project, never committed)
+dvc-storage/
+.mlflow/
+multirun/
