@@ -13,5 +13,6 @@ model:
 
 # Used from Session 2 onwards
 mlflow:
-  tracking_uri: http://localhost:5000
+  # Override per machine with the MLFLOW_TRACKING_URI environment variable.
+  tracking_uri: ${oc.env:MLFLOW_TRACKING_URI,http://localhost:5000}
   experiment_name: credit-default
