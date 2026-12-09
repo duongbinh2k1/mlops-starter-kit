@@ -42,6 +42,9 @@ def main(cfg: DictConfig) -> None:
             signature=infer_signature(result.X_train, result.model.predict(result.X_train)),
             input_example=result.X_train.head(3),
             skops_trusted_types=SKOPS_TRUSTED_TYPES,
+            registered_model_name=(
+                cfg.mlflow.registered_model_name if cfg.mlflow.register else None
+            ),
         )
 
     print({k: round(v, 4) for k, v in result.metrics.items()})
